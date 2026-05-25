@@ -6,9 +6,15 @@ parv-mer-portfolio
 │  │  └─ favicon.png
 │  └─ images
 │     └─ profile.jpeg
+├─ favicon.ico
+├─ googlea7ba266da9f45ffc.html
 ├─ index.html
+├─ llms.txt
+├─ manifest.json
 ├─ README.md
+├─ robots.txt
 ├─ script.js
+├─ sitemap.xml
 └─ style.css
 
 ```
