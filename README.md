@@ -11,6 +11,7 @@ parv-mer-portfolio
 ├─ index.html
 ├─ llms.txt
 ├─ manifest.json
+├─ package-lock.json
 ├─ README.md
 ├─ robots.txt
 ├─ script.js

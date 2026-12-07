@@ -1,752 +1,1312 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <!-- Basic -->
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <head>
+    <!-- Basic -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Parv Mer | Flutter Developer | Rajkot | Portfolio</title>
+    <title>Parv Mer | Flutter Developer | Rajkot | Portfolio</title>
 
-  <meta
-    name="description"
-    content="Parv Mer is a Flutter Developer from Rajkot, India. Creator of TrackMate, Linqdrop, and Playbit. Specializing in Flutter, Firebase, UI design, real-time systems, and scalable mobile app development."
-  />
+    <meta
+      name="description"
+      content="Parv Mer is a Flutter Developer from Rajkot, India. Creator of TrackMate, Linqdrop, and Playbit. Specializing in Flutter, Firebase, UI design, real-time systems, and scalable mobile app development."
+    />
 
-  <meta
-    name="keywords"
-    content="Parv Mer, Parv Mer Portfolio, Flutter Developer Rajkot, Flutter Developer India, Mobile App Developer, Firebase Developer, TrackMate, Linqdrop, Playbit, MCA Developer, UI Designer, Full Stack Developer"
-  />
+    <meta
+      name="keywords"
+      content="Parv Mer, Parv Mer Portfolio, Flutter Developer Rajkot, Flutter Developer India, Mobile App Developer, Firebase Developer, TrackMate, Linqdrop, Playbit, MCA Developer, UI Designer, Full Stack Developer"
+    />
 
-  <meta name="author" content="Parv Mer" />
-  <meta name="robots" content="index,follow,max-image-preview:large" />
-  <meta name="theme-color" content="#060a10" />
+    <meta name="author" content="Parv Mer" />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <meta name="theme-color" content="#060a10" />
 
-  <!-- Canonical -->
-  <link rel="canonical" href="https://parv-portfolio.symplyn.in/" />
+    <!-- Canonical -->
+    <link rel="canonical" href="https://parv-portfolio.symplyn.in/" />
 
-  <!-- Favicons -->
-  <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" sizes="192x192" href="./assets/icons/favicon.png">
-  <link rel="apple-touch-icon" href="./assets/icons/favicon.png">
-  <link rel="shortcut icon" href="/favicon.ico">
+    <!-- Favicons -->
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="192x192"
+      href="./assets/icons/favicon.png"
+    />
+    <link rel="apple-touch-icon" href="./assets/icons/favicon.png" />
+    <link rel="shortcut icon" href="/favicon.ico" />
 
-  <!-- Open Graph -->
-  <meta property="og:locale" content="en_US" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Parv Mer | Flutter Developer Portfolio" />
-  
-  <meta
-    property="og:description"
-    content="Explore projects by Parv Mer including TrackMate, Linqdrop and Playbit. Flutter Developer specializing in mobile apps, Firebase and modern UI systems."
-  />
+    <!-- Open Graph -->
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Parv Mer | Flutter Developer Portfolio"
+    />
 
-  <meta property="og:url" content="https://parv-portfolio.symplyn.in/" />
-  <meta property="og:site_name" content="Parv Mer Portfolio" />
+    <meta
+      property="og:description"
+      content="Explore projects by Parv Mer including TrackMate, Linqdrop and Playbit. Flutter Developer specializing in mobile apps, Firebase and modern UI systems."
+    />
 
-  <!-- YOUR IMAGE -->
-  <meta
-    property="og:image"
-    content="https://parv-portfolio.symplyn.in/assets/images/profile.jpeg"
-  />
+    <meta property="og:url" content="https://parv-portfolio.symplyn.in/" />
+    <meta property="og:site_name" content="Parv Mer Portfolio" />
 
-  <meta
-    property="og:image:secure_url"
-    content="https://parv-portfolio.symplyn.in/assets/images/profile.jpeg"
-  />
+    <!-- YOUR IMAGE -->
+    <meta
+      property="og:image"
+      content="https://parv-portfolio.symplyn.in/assets/images/profile.jpeg"
+    />
 
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="1200" />
-  <meta property="og:image:type" content="image/jpeg" />
+    <meta
+      property="og:image:secure_url"
+      content="https://parv-portfolio.symplyn.in/assets/images/profile.jpeg"
+    />
 
-  <meta
-    itemprop="image"
-    content="https://parv-portfolio.symplyn.in/assets/images/profile.jpeg"
-  />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="1200" />
+    <meta property="og:image:type" content="image/jpeg" />
 
-  <!-- Twitter -->
-  <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      itemprop="image"
+      content="https://parv-portfolio.symplyn.in/assets/images/profile.jpeg"
+    />
 
-  <meta
-    name="twitter:title"
-    content="Parv Mer | Flutter Developer Portfolio"
-  />
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
 
-  <meta
-    name="twitter:description"
-    content="Flutter Developer from Rajkot. Creator of TrackMate, Linqdrop and Playbit."
-  />
+    <meta
+      name="twitter:title"
+      content="Parv Mer | Flutter Developer Portfolio"
+    />
 
-  <meta
-    name="twitter:image"
-    content="https://parv-portfolio.symplyn.in/assets/images/profile.jpeg"
-  />
+    <meta
+      name="twitter:description"
+      content="Flutter Developer from Rajkot. Creator of TrackMate, Linqdrop and Playbit."
+    />
 
-  <!-- Schema -->
-  <script type="application/ld+json">
-{
- "@context":"https://schema.org",
- "@graph":[
-   {
-     "@type":"Person",
-     "name":"Parv Mer",
-     "url":"https://parv-portfolio.symplyn.in/",
-     
-     "image":{
-      "@type":"ImageObject",
-      "url":"https://parv-portfolio.symplyn.in/assets/images/profile.jpeg",
-      "width":"1200",
-      "height":"1200"
-     },
+    <meta
+      name="twitter:image"
+      content="https://parv-portfolio.symplyn.in/assets/images/profile.jpeg"
+    />
 
-     "jobTitle":"Flutter Developer",
+    <!-- Schema -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "name": "Parv Mer",
+            "url": "https://parv-portfolio.symplyn.in/",
 
-     "description":"Flutter Developer specializing in Flutter, Firebase, mobile applications and scalable UI systems.",
+            "image": {
+              "@type": "ImageObject",
+              "url": "https://parv-portfolio.symplyn.in/assets/images/profile.jpeg",
+              "width": "1200",
+              "height": "1200"
+            },
 
-     "alumniOf":{
-        "@type":"CollegeOrUniversity",
-        "name":"JAIN (Deemed-to-be University)"
-     },
+            "jobTitle": "Flutter Developer",
 
-     "sameAs":[
-       "https://github.com/Parvmer26",
-       "https://www.linkedin.com/in/parvmer26",
-       "https://x.com/ItsParvmer",
-       "https://www.instagram.com/itsparvmer"
-     ],
+            "description": "Flutter Developer specializing in Flutter, Firebase, mobile applications and scalable UI systems.",
 
-     "knowsAbout":[
-        "Flutter",
-        "Firebase",
-        "Dart",
-        "Node.js",
-        "Mobile App Development",
-        "GPS Systems",
-        "Full Stack Development"
-     ]
-   },
+            "alumniOf": {
+              "@type": "CollegeOrUniversity",
+              "name": "JAIN (Deemed-to-be University)"
+            },
 
-   {
-      "@type":"WebSite",
-      "name":"Parv Mer Portfolio",
-      "url":"https://parv-portfolio.symplyn.in/"
-   }
- ]
-}
-</script>
+            "sameAs": [
+              "https://github.com/Parvmer26",
+              "https://www.linkedin.com/in/parvmer26",
+              "https://x.com/ItsParvmer",
+              "https://www.instagram.com/itsparvmer"
+            ],
 
-  <!-- DNS -->
-  <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
-  <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
-  <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com" />
+            "knowsAbout": [
+              "Flutter",
+              "Firebase",
+              "Dart",
+              "Node.js",
+              "Mobile App Development",
+              "GPS Systems",
+              "Full Stack Development"
+            ]
+          },
 
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+          {
+            "@type": "WebSite",
+            "name": "Parv Mer Portfolio",
+            "url": "https://parv-portfolio.symplyn.in/"
+          }
+        ]
+      }
+    </script>
 
-  <link
-    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap"
-    rel="stylesheet"
-  />
+    <!-- DNS -->
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+    <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com" />
 
-  <!-- Font Awesome -->
-  <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
-    media="print"
-    onload="this.media='all'"
-  />
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-  <noscript>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      media="print"
+      onload="this.media = 'all'"
     />
-  </noscript>
 
-  <!-- GSAP -->
-  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      />
+    </noscript>
 
-  <!-- CSS -->
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
+    <!-- GSAP -->
+    <script
+      defer
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"
+    ></script>
+    <script
+      defer
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"
+    ></script>
 
-<!-- LOADER -->
-<div id="loader">
-  <canvas id="loader-canvas"></canvas>
-  <div class="loader-content">
-    <div class="loader-tagline" id="loader-tagline">Architecting Cross-Platform Apps</div>
-    <div class="loader-progress">
-      <div class="loader-bar-track">
-        <div class="loader-bar" id="loader-bar"></div>
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- LOADER -->
+    <div id="loader">
+      <canvas id="loader-canvas"></canvas>
+      <div class="loader-content">
+        <div class="loader-tagline" id="loader-tagline">
+          Building Digital Experiences
+        </div>
+        <div class="loader-progress">
+          <div class="loader-bar-track">
+            <div class="loader-bar" id="loader-bar"></div>
+          </div>
+          <div class="loader-percent" id="loader-percent">0%</div>
+        </div>
       </div>
-      <div class="loader-percent" id="loader-percent">0%</div>
-    </div>
-  </div>
-  <div class="loader-status" id="loader-status">Initializing...</div>
-</div>
-
-<!-- CURSOR (desktop only) -->
-<div class="cursor-dot" id="cursor-dot"></div>
-<div class="cursor-ring" id="cursor-ring"></div>
-
-<!-- AURORA BLOBS -->
-<div class="aurora">
-  <div class="aurora-blob a1"></div>
-  <div class="aurora-blob a2"></div>
-  <div class="aurora-blob a3"></div>
-  <div class="aurora-blob a4"></div>
-</div>
-
-<!-- PARTICLE CANVAS -->
-<canvas id="bg-canvas"></canvas>
-
-<!-- NAVBAR -->
-<header class="navbar" id="navbar">
-  <div class="nav-container">
-    <a href="#home" class="nav-logo">PM<span class="ac">.</span></a>
-    <nav class="nav-links" id="desktop-nav">
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <a href="#contact" class="nav-hire"><span>Hire Me</span></a>
-    <button class="nav-burger" id="hamburger" aria-label="Toggle menu">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-</header>
-
-<!-- Mobile Menu -->
-<div class="mob-menu" id="mob-menu">
-  <button class="mob-close" id="mob-close" aria-label="Close menu">
-    <i class="fa-solid fa-xmark"></i>
-  </button>
-  <nav class="mob-nav">
-    <a href="#about" class="mob-link">About</a>
-    <a href="#skills" class="mob-link">Skills</a>
-    <a href="#experience" class="mob-link">Experience</a>
-    <a href="#projects" class="mob-link">Projects</a>
-    <a href="#contact" class="mob-link">Contact</a>
-  </nav>
-</div>
-
-<!-- HERO -->
-<section id="home" class="hero-section">
-  <div class="hero-grid-bg"></div>
-  <div class="hero-glow-orb"></div>
-  <canvas id="hero-3d"></canvas>
-  <div class="hero-vignette"></div>
-
-  <div class="hero-content hero-hidden">
-    <div class="hero-badge">
-      <span class="badge-dot"></span>
-      Available for Opportunities
+      <div class="loader-status" id="loader-status">Initializing...</div>
     </div>
 
-    <h1 class="hero-title">
-      <span class="title-solid">PARV</span>
-      <span class="title-outline">MER</span>
-    </h1>
+    <!-- CURSOR (desktop only) -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-ring" id="cursor-ring"></div>
 
-    <p style="display:none">
-Parv Mer is a Flutter Developer from Rajkot, Gujarat, India and creator of TrackMate, Linqdrop and Playbit. Experienced in Firebase, GPS systems, UI design and cross-platform app development.
+    <!-- AURORA BLOBS -->
+    <div class="aurora">
+      <div class="aurora-blob a1"></div>
+      <div class="aurora-blob a2"></div>
+      <div class="aurora-blob a3"></div>
+      <div class="aurora-blob a4"></div>
+    </div>
+
+    <!-- PARTICLE CANVAS -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- NAVBAR -->
+    <header class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#home" class="nav-logo">PM<span class="ac">.</span></a>
+        <nav class="nav-links" id="desktop-nav">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a href="#contact" class="nav-hire"><span>Hire Me</span></a>
+        <button class="nav-burger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mob-menu" id="mob-menu">
+      <button class="mob-close" id="mob-close" aria-label="Close menu">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <nav class="mob-nav">
+        <a href="#about" class="mob-link">About</a>
+        <a href="#skills" class="mob-link">Skills</a>
+        <a href="#experience" class="mob-link">Experience</a>
+        <a href="#projects" class="mob-link">Projects</a>
+        <a href="#contact" class="mob-link">Contact</a>
+      </nav>
+    </div>
+
+    <!-- HERO -->
+    <section id="home" class="hero-section">
+      <div class="hero-grid-bg"></div>
+      <div class="hero-glow-orb"></div>
+      <canvas id="hero-3d"></canvas>
+      <div class="hero-vignette"></div>
+
+      <div class="hero-content hero-hidden">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Available for Opportunities
+        </div>
+
+        <h1 class="hero-title">
+          <span class="title-solid">PARV</span>
+          <span class="title-outline">MER</span>
+        </h1>
+
+        <p style="display: none">
+          Parv Mer is a Full Stack Web &amp; Mobile Developer and Creative
+          Designer from Rajkot, Gujarat, India.
+        </p>
+
+        <div class="hero-typed-row">
+          <span class="typed-label">I build </span>
+          <span class="typed-value" id="typed-word"></span>
+          <span class="typed-caret">|</span>
+        </div>
+
+        <p class="hero-desc">
+          Full Stack Web &amp; Mobile Developer and Creative Designer
+          building<br class="br-hide" />
+          websites, mobile apps, business software and digital experiences.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn-solid">View Projects</a>
+          <a href="#contact" class="btn-outline">Get In Touch</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-val">2+</span>
+            <span class="stat-lbl">Years Experience</span>
+          </div>
+          <div class="stat-rule"></div>
+          <div class="stat-item">
+            <span class="stat-val">6–7</span>
+            <span class="stat-lbl">Production Apps</span>
+          </div>
+          <div class="stat-rule"></div>
+          <div class="stat-item">
+            <span class="stat-val">4</span>
+            <span class="stat-lbl">Websites Delivered</span>
+          </div>
+          <div class="stat-rule"></div>
+          <div class="stat-item">
+            <span class="stat-val">1,000+</span>
+            <span class="stat-lbl">Users Served</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll">
+        <div class="scroll-bar"></div>
+        <span>scroll</span>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about-section">
+      <div class="section-container">
+        <div class="about-layout">
+          <div class="about-visual" data-aos="fade-right">
+            <div class="photo-frame" id="photo-frame">
+              <div class="photo-frame-inner">
+                <div class="frame-corner fc-tl"></div>
+                <div class="frame-corner fc-tr"></div>
+                <div class="frame-corner fc-bl"></div>
+                <div class="frame-corner fc-br"></div>
+                <div class="photo-box">
+                  <img
+                    src="assets/images/profile.jpeg"
+                    alt="Parv Mer, Web &amp; Mobile Developer"
+                    id="profile-img"
+                    loading="eager"
+                    decoding="sync"
+                  />
+                  <div class="photo-initials" id="photo-initials">PM</div>
+                </div>
+              </div>
+            </div>
+            <div class="about-badge ab1">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <strong>Rajkot, Gujarat</strong>
+                <span>India</span>
+              </div>
+            </div>
+            <div class="about-badge ab2">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <div>
+                <strong>MCA , JAIN</strong>
+                <span>Bangalore, 2025–27</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-text" data-aos="fade-left">
+            <span class="eyebrow">About Me</span>
+            <h2 class="section-title">
+              Web &amp; Mobile Developer<br />&amp; Creative Designer
+            </h2>
+
+            <p class="body-p">
+              I am a Full Stack Web &amp; Mobile Developer with
+              <strong>2+ years</strong> of experience building responsive
+              websites, cross-platform Flutter apps and custom business
+              software. My work covers React.js, Firebase, ERP and CRM
+              solutions, admin panels, e-commerce, API integration and
+              deployment.
+            </p>
+            <p class="body-p">
+              I also create social media graphics, posters, presentations,
+              AI-generated visuals and video content. I have contributed to
+              <strong>4 live websites and 6–7 production apps</strong> and am
+              currently pursuing MCA at JAIN (Deemed-to-be University),
+              Bangalore.
+            </p>
+
+            <div class="journey">
+              <div class="journey-line"></div>
+              <div class="j-item">
+                <div class="j-dot"></div>
+                <span class="j-year">2022</span>
+                <div class="j-info">
+                  <h4>BCA , Atmiya University, Rajkot</h4>
+                  <p>Began Computer Applications studies</p>
+                </div>
+              </div>
+              <div class="j-item">
+                <div class="j-dot"></div>
+                <span class="j-year">2024</span>
+                <div class="j-info">
+                  <h4>Entered Flutter Development</h4>
+                  <p>Built skills in Dart, Firebase &amp; maps integration</p>
+                </div>
+              </div>
+              <div class="j-item">
+                <div class="j-dot"></div>
+                <span class="j-year">2025</span>
+                <div class="j-info">
+                  <h4>Internship , Divine IT Solutions</h4>
+                  <p>4 months on-site · 6–7 production apps shipped</p>
+                </div>
+              </div>
+              <div class="j-item j-active">
+                <div class="j-dot"></div>
+                <span class="j-year">Now</span>
+                <div class="j-info">
+                  <h4>MCA , JAIN University, Bangalore</h4>
+                  <p>Web development, creative design &amp; MCA</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <a
+                href="https://github.com/Parvmer26"
+                target="_blank"
+                rel="noopener"
+                class="s-chip"
+                ><i class="fa-brands fa-github"></i> GitHub</a
+              >
+              <a
+                href="https://www.linkedin.com/in/parvmer26"
+                target="_blank"
+                rel="noopener"
+                class="s-chip"
+                ><i class="fa-brands fa-linkedin"></i> LinkedIn</a
+              >
+              <a
+                href="https://x.com/ItsParvmer"
+                target="_blank"
+                rel="noopener"
+                class="s-chip"
+                ><i class="fa-brands fa-x-twitter"></i> Twitter</a
+              >
+              <a
+                href="https://www.instagram.com/itsparvmer"
+                target="_blank"
+                rel="noopener"
+                class="s-chip"
+                ><i class="fa-brands fa-instagram"></i> Instagram</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section skills-section">
+      <div class="section-container">
+        <span class="eyebrow">What I Know</span>
+        <h2 class="section-title">Skills &amp; Expertise</h2>
+
+        <div class="marquee-outer">
+          <div class="marquee-inner">
+            <div class="marquee-track">
+              <span>React.js</span><span>JavaScript</span><span>HTML5</span
+              ><span>CSS3</span><span>Flutter</span><span>Dart</span
+              ><span>Firebase</span><span>Supabase</span><span>SQLite</span
+              ><span>REST APIs</span><span>ERP &amp; CRM</span><span>Figma</span
+              ><span>Canva</span><span>Graphic Design</span
+              ><span>AI Visuals</span><span>Video Editing</span><span>SEO</span
+              ><span>Git &amp; GitHub</span><span>CI/CD</span>
+              <span>React.js</span><span>JavaScript</span><span>HTML5</span
+              ><span>CSS3</span><span>Flutter</span><span>Dart</span
+              ><span>Firebase</span><span>Supabase</span><span>SQLite</span
+              ><span>REST APIs</span><span>ERP &amp; CRM</span><span>Figma</span
+              ><span>Canva</span><span>Graphic Design</span
+              ><span>AI Visuals</span><span>Video Editing</span><span>SEO</span
+              ><span>Git &amp; GitHub</span><span>CI/CD</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-grid">
+          <div class="skill-card" data-aos="fade-up" data-aos-delay="0">
+            <div class="skill-card-icon"><i class="fa-solid fa-globe"></i></div>
+            <h3>Web Development</h3>
+            <div class="proj-stack">
+              <span>React.js</span><span>JavaScript</span><span>HTML5</span
+              ><span>CSS3</span><span>Responsive Design</span><span>SEO</span
+              ><span>REST APIs</span><span>Payment Integration</span>
+            </div>
+          </div>
+          <div class="skill-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="skill-card-icon">
+              <i class="fa-solid fa-mobile-screen"></i>
+            </div>
+            <h3>Mobile Development</h3>
+            <div class="proj-stack">
+              <span>Flutter</span><span>Dart</span><span>Android</span
+              ><span>iOS</span><span>GetX</span><span>Provider</span
+              ><span>Material Design 3</span><span>Deep Linking</span
+              ><span>FCM</span><span>GPS</span><span>OpenStreetMap</span
+              ><span>Nearby Connections</span><span>Offline-First</span>
+            </div>
+          </div>
+          <div class="skill-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="skill-card-icon">
+              <i class="fa-solid fa-palette"></i>
+            </div>
+            <h3>Creative Design</h3>
+            <div class="proj-stack">
+              <span>Figma</span><span>Canva</span><span>UI/UX Design</span
+              ><span>Social Media Design</span><span>Poster Design</span
+              ><span>Presentations</span><span>AI Visual Generation</span
+              ><span>Reels</span><span>Video Editing</span>
+            </div>
+          </div>
+          <div class="skill-card" data-aos="fade-up" data-aos-delay="0">
+            <div class="skill-card-icon"><i class="fa-solid fa-cloud"></i></div>
+            <h3>Backend &amp; Cloud</h3>
+            <div class="proj-stack">
+              <span>Firebase Auth</span><span>Firestore</span
+              ><span>Realtime Database</span><span>Cloud Storage</span
+              ><span>Supabase</span><span>SQLite</span
+              ><span>JSON Serialization</span
+              ><span>Clean Architecture (MVVM)</span>
+            </div>
+          </div>
+          <div class="skill-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="skill-card-icon">
+              <i class="fa-solid fa-layer-group"></i>
+            </div>
+            <h3>Business Software</h3>
+            <div class="proj-stack">
+              <span>ERP &amp; CRM</span><span>Web Apps</span
+              ><span>Admin Panels</span><span>E-Commerce</span
+              ><span>Landing Pages</span><span>AI-Powered Solutions</span
+              ><span>Website Maintenance</span>
+            </div>
+          </div>
+          <div class="skill-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="skill-card-icon"><i class="fa-solid fa-code"></i></div>
+            <h3>Testing &amp; Deployment</h3>
+            <div class="proj-stack">
+              <span>Git &amp; GitHub</span><span>GitHub Actions CI/CD</span
+              ><span>Postman</span><span>Unit &amp; Widget Testing</span
+              ><span>Integration Testing</span><span>Android Studio</span
+              ><span>VS Code</span><span>Xcode</span><span>Play Store</span
+              ><span>App Store</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section exp-section">
+      <div class="section-container">
+        <span class="eyebrow">My Journey</span>
+        <h2 class="section-title">Experience</h2>
+
+        <div class="exp-wrapper">
+          <div class="exp-spine"></div>
+
+          <div class="exp-entry" data-aos="fade-up">
+            <div class="exp-node">
+              <div class="exp-node-pulse"></div>
+              <div class="exp-node-core"></div>
+            </div>
+
+            <div class="exp-card">
+              <div class="exp-card-header">
+                <div class="exp-card-title">
+                  <h3>Creative Designer &amp; Web Developer</h3>
+                  <p class="exp-company">
+                    <i class="fa-solid fa-building"></i>
+                    SuperMedia &nbsp;·&nbsp; Creative Agency
+                  </p>
+                </div>
+
+                <div class="exp-date-badge">Jun 2026 - Present</div>
+              </div>
+
+              <div class="exp-tech-row">
+                <span>Social Media Design</span>
+                <span>Graphic Design</span>
+                <span>Canva</span>
+                <span>Branding</span>
+                <span>AI Visuals</span>
+                <span>Video Editing</span>
+                <span>Presentation Design</span>
+                <span>React.js</span>
+                <span>Web Development</span>
+              </div>
+
+              <ul class="exp-points">
+                <li>
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span>
+                    Designed
+                    <strong
+                      >social media posts, carousel designs, posters and
+                      promotional graphics</strong
+                    >
+                    for multiple clients, creating visually engaging content
+                    aligned with their brand identity and marketing objectives.
+                  </span>
+                </li>
+
+                <li>
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span>
+                    Developed
+                    <strong
+                      >creative visual concepts and digital marketing
+                      assets</strong
+                    >, with a strong focus on typography, color composition,
+                    visual hierarchy, layout and brand consistency across
+                    digital platforms.
+                  </span>
+                </li>
+
+                <li>
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span>
+                    Created
+                    <strong>AI-generated visuals and creative content</strong>
+                    using AI-powered tools, combining artificial intelligence
+                    with manual design refinement to deliver polished and
+                    campaign-ready graphics.
+                  </span>
+                </li>
+
+                <li>
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span>
+                    Produced and edited
+                    <strong
+                      >social media reels, short-form videos and promotional
+                      video content</strong
+                    >, focusing on visual storytelling, smooth transitions and
+                    engaging presentation.
+                  </span>
+                </li>
+
+                <li>
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span>
+                    Designed
+                    <strong
+                      >professional presentations, marketing creatives and
+                      branded digital materials</strong
+                    >, transforming content and ideas into clear, visually
+                    appealing and audience-focused designs.
+                  </span>
+                </li>
+
+                <li>
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span>
+                    Contributed to
+                    <strong
+                      >website development and responsive UI
+                      implementation</strong
+                    >, building and refining modern web interfaces using
+                    React.js, HTML, CSS and JavaScript with attention to
+                    usability and cross-device compatibility.
+                  </span>
+                </li>
+
+                <li>
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span>
+                    Assisted with
+                    <strong
+                      >website deployment, performance optimization, bug fixing
+                      and ongoing maintenance</strong
+                    >, ensuring reliable functionality, responsive layouts and
+                    consistent user experiences across devices.
+                  </span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="exp-entry" data-aos="fade-up">
+            <div class="exp-node">
+              <div class="exp-node-pulse"></div>
+              <div class="exp-node-core"></div>
+            </div>
+            <div class="exp-card">
+              <div class="exp-card-header">
+                <div class="exp-card-title">
+                  <h3>Flutter Developer Intern</h3>
+                  <p class="exp-company">
+                    <i class="fa-solid fa-building"></i> Divine IT Solutions
+                    &nbsp;·&nbsp; On-site, Rajkot
+                  </p>
+                </div>
+                <div class="exp-date-badge">Oct 2025 – Feb 2026</div>
+              </div>
+              <div class="exp-tech-row">
+                <span>Flutter</span><span>Dart</span><span>Firebase</span
+                ><span>GetX</span><span>Provider</span><span>REST API</span
+                ><span>GitHub Actions</span><span>Play Store</span
+                ><span>App Store</span>
+              </div>
+              <ul class="exp-points">
+                <li>
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span
+                    >Owned end-to-end <strong>UI redesign</strong> of a
+                    production Flutter app , translated Figma mockups into
+                    pixel-perfect Material Design 3 interfaces, reducing
+                    reported UI bugs by <strong>40%</strong> post-launch across
+                    3+ screens.</span
+                  >
+                </li>
+                <li>
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span
+                    >Engineered
+                    <strong
+                      >FCM push notifications, deep linking, and background task
+                      scheduling</strong
+                    >
+                    across 3 client apps, directly improving user retention and
+                    re-engagement on Android and iOS.</span
+                  >
+                </li>
+                <li>
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span
+                    >Architected state management using
+                    <strong>GetX and Provider</strong> following Clean
+                    Architecture (MVVM), reducing widget rebuild frequency by
+                    30% and measurably improving app responsiveness.</span
+                  >
+                </li>
+                <li>
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span
+                    >Integrated <strong>10+ third-party REST APIs</strong> with
+                    JSON serialization alongside Firebase Auth, Firestore,
+                    Realtime Database, and Cloud Storage; built offline-first
+                    data sync using SQLite and shared_preferences.</span
+                  >
+                </li>
+                <li>
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span
+                    >Automated the full build, test, and release pipeline using
+                    <strong>GitHub Actions CI/CD</strong>, cutting manual
+                    deployment effort per release cycle by 60%.</span
+                  >
+                </li>
+                <li>
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span
+                    >Built unit, widget, and integration test suites using
+                    <strong>flutter_test</strong>, achieving full coverage
+                    across all critical user flows before every Play Store and
+                    App Store submission.</span
+                  >
+                </li>
+                <li>
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span
+                    >Shipped features across
+                    <strong>6–7 production Flutter apps</strong> serving
+                    100–1,000+ active users across fintech, logistics, and
+                    services verticals , handling independent release signing,
+                    versioning, and store deployments.</span
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section proj-section">
+      <div class="section-container">
+        <span class="eyebrow">My Work</span>
+        <h2 class="section-title">Featured Projects</h2>
+
+        <div class="proj-grid">
+          <!-- TrackMate , Featured -->
+          <div class="proj-card proj-featured" data-aos="fade-up">
+            <div class="proj-spotlight"></div>
+            <div class="proj-body">
+              <div class="proj-head">
+                <span class="proj-index">01</span>
+                <span class="proj-live-badge"
+                  ><i class="fa-solid fa-graduation-cap"></i> Final Year
+                  Project</span
+                >
+              </div>
+              <div class="proj-icon-wrap"><i class="fa-solid fa-bus"></i></div>
+              <h3>TrackMate</h3>
+              <p class="proj-subtitle">Real-Time Bus Tracking System</p>
+              <p class="proj-desc">
+                A Flutter &amp; Firebase-powered school bus tracking system
+                built for student safety. Delivers live GPS tracking via
+                OpenStreetMap with <strong>sub-2-second sync latency</strong>,
+                QR-based student check-ins, and automated SMS alerts to parents.
+                Role-based access for administrators, conductors, and students ,
+                eliminating manual tracking and reducing operational overhead by
+                90%. Architected with a modular, scalable clean structure with
+                extension points for live ETA and route optimization.
+              </p>
+              <div class="proj-stack">
+                <span>Flutter</span><span>Firebase Realtime DB</span
+                ><span>OpenStreetMap</span><span>GPS</span
+                ><span>QR Scanner</span><span>SMS Alerts</span
+                ><span>Clean Architecture</span>
+              </div>
+              <div class="proj-footer">
+                <a
+                  href="https://github.com/Parvmer26/Trackmate_BusTracking_System"
+                  target="_blank"
+                  rel="noopener"
+                  class="proj-btn"
+                >
+                  <i class="fa-brands fa-github"></i> View on GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Linqdrop -->
+          <div class="proj-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="proj-spotlight"></div>
+            <div class="proj-body">
+              <div class="proj-head"><span class="proj-index">02</span></div>
+              <div class="proj-icon-wrap"><i class="fa-solid fa-wifi"></i></div>
+              <h3>Linqdrop</h3>
+              <p class="proj-subtitle">Offline Peer-to-Peer Sharing App</p>
+              <p class="proj-desc">
+                An offline-first Flutter app for encrypted file, link, and text
+                transfers between Android devices , no internet required. Uses
+                Google's Nearby Connections API with QR code-based device
+                pairing achieving a
+                <strong>3-second average connection time</strong> and robust
+                error-recovery for stable sessions over Bluetooth and Wi-Fi.
+                Features a modern Material 3 UI with theme switching and native
+                sharing integration.
+              </p>
+              <div class="proj-stack">
+                <span>Flutter</span><span>Nearby Connections API</span
+                ><span>QR Pairing</span><span>Material 3</span
+                ><span>Bluetooth / Wi-Fi</span><span>Offline-First</span>
+              </div>
+              <div class="proj-footer">
+                <a
+                  href="https://github.com/Parvmer26/Linqdrop"
+                  target="_blank"
+                  rel="noopener"
+                  class="proj-btn"
+                >
+                  <i class="fa-brands fa-github"></i> View on GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- ClimateIQ -->
+          <div class="proj-card" data-aos="fade-up" data-aos-delay="150">
+            <div class="proj-spotlight"></div>
+            <div class="proj-body">
+              <div class="proj-head"><span class="proj-index">03</span></div>
+              <div class="proj-icon-wrap">
+                <i class="fa-solid fa-cloud-sun"></i>
+              </div>
+              <h3>ClimateIQ</h3>
+              <p class="proj-subtitle">Location-Based Weather App</p>
+              <p class="proj-desc">
+                A cross-platform weather app with GPS-based real-time forecasts
+                and a
+                <strong>sub-1.5-second first-launch load time</strong> through
+                API response caching. Integrates OpenWeatherMap REST API using
+                clean architecture with optimized state management. Presents
+                temperature, humidity, wind speed, and conditions through a
+                polished UI with custom Lottie animations, including
+                comprehensive error handling for location permissions and
+                network failures.
+              </p>
+              <div class="proj-stack">
+                <span>Flutter</span><span>OpenWeatherMap API</span
+                ><span>Lottie</span><span>GPS</span><span>Dart</span
+                ><span>Response Caching</span>
+              </div>
+              <div class="proj-footer">
+                <a
+                  href="https://github.com/Parvmer26/ClimateIQ"
+                  target="_blank"
+                  rel="noopener"
+                  class="proj-btn"
+                >
+                  <i class="fa-brands fa-github"></i> View on GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cartify -->
+          <div class="proj-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="proj-spotlight"></div>
+            <div class="proj-body">
+              <div class="proj-head"><span class="proj-index">04</span></div>
+              <div class="proj-icon-wrap">
+                <i class="fa-solid fa-cart-shopping"></i>
+              </div>
+              <h3>Cartify</h3>
+              <p class="proj-subtitle">E-Commerce UI Application</p>
+              <p class="proj-desc">
+                A production-quality Flutter e-commerce UI with a reusable
+                component architecture covering product listing, cart, and
+                checkout , built to responsive layout principles for
+                multi-device support. Implements
+                <strong>Hero animations</strong> for seamless screen transitions
+                and Provider for reactive cart state with real-time badge count
+                updates. Serves as a scalable foundation for full-featured
+                retail applications.
+              </p>
+              <div class="proj-stack">
+                <span>Flutter</span><span>Dart</span><span>Provider</span
+                ><span>Hero Animations</span><span>Responsive Design</span>
+              </div>
+              <div class="proj-footer">
+                <a
+                  href="https://github.com/Parvmer26/EcommerceApp"
+                  target="_blank"
+                  rel="noopener"
+                  class="proj-btn"
+                >
+                  <i class="fa-brands fa-github"></i> View on GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="proj-card" data-aos="fade-up">
+            <div class="proj-spotlight"></div>
+            <div class="proj-body">
+              <div class="proj-head"><span class="proj-index">05</span></div>
+              <div class="proj-icon-wrap">
+                <i class="fa-solid fa-globe"></i>
+              </div>
+              <h3>SuperMedia</h3>
+              <p class="proj-subtitle">Creative Agency Website</p>
+              
+<p class="proj-desc">
+  A modern, responsive creative agency website showcasing three
+  core service areas: <strong>design, content creation and web
+  development</strong>. Developed using React.js with a focus on
+  visual hierarchy, brand consistency, responsive layouts and
+  intuitive navigation. Presents the agency's creative capabilities
+  through a professional digital experience. Designed and deployed
+  to establish a strong online presence and communicate the agency's
+  services effectively to potential clients.
 </p>
 
-    <div class="hero-typed-row">
-      <span class="typed-label">I build </span>
-      <span class="typed-value" id="typed-word"></span>
-      <span class="typed-caret">|</span>
-    </div>
+              
+<div class="proj-stack">
+  <span>React.js</span>
+  <span>JavaScript</span>
+  <span>HTML5</span>
+  <span>CSS3</span>
+  <span>Responsive Design</span>
+  <span>Deployment</span>
+</div>
 
-    <p class="hero-desc">
-      Flutter Developer crafting production-ready mobile applications with<br class="br-hide" />
-      beautiful interfaces, real-time GPS tracking, and Firebase-powered backends.
-    </p>
-
-    <div class="hero-actions">
-      <a href="#projects" class="btn-solid">View Projects</a>
-      <a href="#contact" class="btn-outline">Get In Touch</a>
-    </div>
-
-    <div class="hero-stats">
-      <div class="stat-item">
-        <span class="stat-val">2+</span>
-        <span class="stat-lbl">Years Coding</span>
-      </div>
-      <div class="stat-rule"></div>
-      <div class="stat-item">
-        <span class="stat-val">6–7</span>
-        <span class="stat-lbl">Apps Built</span>
-      </div>
-      <div class="stat-rule"></div>
-      <div class="stat-item">
-        <span class="stat-val">4+</span>
-        <span class="stat-lbl">Months Interned</span>
-      </div>
-      <div class="stat-rule"></div>
-      <div class="stat-item">
-        <span class="stat-val">15+</span>
-        <span class="stat-lbl">Technologies</span>
-      </div>
-    </div>
-  </div>
-
-  <div class="hero-scroll">
-    <div class="scroll-bar"></div>
-    <span>scroll</span>
-  </div>
-</section>
-
-<!-- ABOUT -->
-<section id="about" class="section about-section">
-  <div class="section-container">
-    <div class="about-layout">
-      <div class="about-visual" data-aos="fade-right">
-        <div class="photo-frame" id="photo-frame">
-          <div class="photo-frame-inner">
-            <div class="frame-corner fc-tl"></div>
-            <div class="frame-corner fc-tr"></div>
-            <div class="frame-corner fc-bl"></div>
-            <div class="frame-corner fc-br"></div>
-            <div class="photo-box">
-              <img src="assets/images/profile.jpeg" alt="Parv Mer — Flutter Developer" id="profile-img" loading="eager" decoding="sync" />
-              <div class="photo-initials" id="photo-initials">PM</div>
+              <div class="proj-footer">
+                <a
+                  href="https://supermedia.co.in"
+                  target="_blank"
+                  rel="noopener"
+                  class="proj-btn"
+                  ><i class="fa-solid fa-arrow-up-right-from-square"></i> View
+                  Website</a
+                >
+              </div>
             </div>
           </div>
-        </div>
-        <div class="about-badge ab1">
-          <i class="fa-solid fa-location-dot"></i>
-          <div>
-            <strong>Rajkot, Gujarat</strong>
-            <span>India</span>
-          </div>
-        </div>
-        <div class="about-badge ab2">
-          <i class="fa-solid fa-graduation-cap"></i>
-          <div>
-            <strong>MCA — JAIN</strong>
-            <span>Bangalore, 2025–27</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="about-text" data-aos="fade-left">
-        <span class="eyebrow">About Me</span>
-        <h2 class="section-title">Flutter Developer<br />&amp; Mobile Engineer</h2>
-
-        <p class="body-p">
-  Flutter Developer with <strong>2+ years</strong> of hands-on experience building production-grade cross-platform mobile applications, including <strong>4 months of on-site internship</strong> at Divine IT Solutions, Rajkot. I specialize in clean architecture patterns (MVVM), state management with GetX and Provider, Firebase backend integration, and end-to-end CI/CD automation for Play Store and App Store releases.
-</p>
-<p class="body-p">
-  Shipped <strong>6–7 live production apps</strong> across fintech, logistics, and services — from a real-time GPS bus tracking system with sub-2-second sync to an offline peer-to-peer file sharing app — cutting UI bugs by <strong>40%</strong> and release cycles by <strong>60%</strong>. Currently pursuing MCA at JAIN (Deemed-to-be University), Bangalore.
+          <div class="proj-card" data-aos="fade-up">
+            <div class="proj-spotlight"></div>
+            <div class="proj-body">
+              <div class="proj-head"><span class="proj-index">06</span></div>
+              <div class="proj-icon-wrap">
+                <i class="fa-solid fa-industry"></i>
+              </div>
+              <h3>O3 Greentech</h3>
+              <p class="proj-subtitle">Industrial Corporate Website</p>
+              
+<p class="proj-desc">
+  A professional corporate website developed for an industrial
+  ozone technology solutions provider. Showcases ozone-based
+  solutions across <strong>five industry verticals: water,
+  food, pharmaceuticals, industrial applications and life
+  support</strong>. Built using React.js with structured service
+  content, responsive layouts and intuitive navigation.
+  Focused on simplifying complex industrial information through
+  a clean, accessible and professional interface that communicates
+  the company's technical expertise and business capabilities.
 </p>
 
-        <div class="journey">
-          <div class="journey-line"></div>
-          <div class="j-item">
-            <div class="j-dot"></div>
-            <span class="j-year">2022</span>
-            <div class="j-info">
-              <h4>BCA — Atmiya University, Rajkot</h4>
-              <p>Began Computer Applications studies</p>
+              
+<div class="proj-stack">
+  <span>React.js</span>
+  <span>JavaScript</span>
+  <span>HTML5</span>
+  <span>CSS3</span>
+  <span>Responsive Design</span>
+  <span>Deployment</span>
+</div>
+
+              <div class="proj-footer">
+                <a
+                  href="https://o3greentech.com"
+                  target="_blank"
+                  rel="noopener"
+                  class="proj-btn"
+                  ><i class="fa-solid fa-arrow-up-right-from-square"></i> View
+                  Website</a
+                >
+              </div>
             </div>
           </div>
-          <div class="j-item">
-            <div class="j-dot"></div>
-            <span class="j-year">2024</span>
-            <div class="j-info">
-              <h4>Entered Flutter Development</h4>
-              <p>Mastered Dart, Firebase &amp; maps integration</p>
+          <div class="proj-card" data-aos="fade-up">
+            <div class="proj-spotlight"></div>
+            <div class="proj-body">
+              <div class="proj-head"><span class="proj-index">07</span></div>
+              <div class="proj-icon-wrap">
+                <i class="fa-solid fa-cart-shopping"></i>
+              </div>
+              <h3>Ice Cream Mixes</h3>
+              <p class="proj-subtitle">E-Commerce Catalog Website</p>
+              
+<p class="proj-desc">
+  A responsive e-commerce catalog website featuring
+  <strong>16 products, including 10 ice cream mixes and
+  6 beverage mixes</strong>. Developed using React.js with
+  dynamic product listings, search functionality, category-based
+  filtering and an interactive shopping cart. Implements a
+  WhatsApp-based ordering system that automatically prepares
+  order messages based on selected products. Designed to deliver
+  a simplified purchasing experience with responsive interfaces,
+  convenient product discovery and direct customer communication.
+</p>
+
+              
+<div class="proj-stack">
+  <span>React.js</span>
+  <span>JavaScript</span>
+  <span>Product Filtering</span>
+  <span>Shopping Cart</span>
+  <span>WhatsApp Integration</span>
+  <span>Responsive Design</span>
+</div>
+
+<div class="proj-footer">
+      <a href="https://icecreammix.symplyn.in/"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="proj-btn">
+        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        View Website
+      </a>
+    </div>
+
             </div>
           </div>
-          <div class="j-item">
-            <div class="j-dot"></div>
-            <span class="j-year">2025</span>
-            <div class="j-info">
-              <h4>Internship — Divine IT Solutions</h4>
-              <p>4 months on-site · 6–7 production apps shipped</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section testi-section">
+      <div class="section-container">
+        <span class="eyebrow">Kind Words</span>
+        <h2 class="section-title">Testimonials</h2>
+        <div class="testi-grid">
+          <div
+            class="testi-card"
+            data-aos="fade-up"
+            style="display: flex; flex-direction: column"
+          >
+            <div class="testi-quote-icon">
+              <i class="fa-solid fa-quote-left"></i>
+            </div>
+            <p style="flex: 1">
+              "During his internship, Parv showcased excellent UI design skills
+              and strong independence. He quickly understood project goals and
+              delivered clean, functional code for our development modules."
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">M</div>
+              <div><strong>Mentor</strong><span>Zentech Solution</span></div>
             </div>
           </div>
-          <div class="j-item j-active">
-            <div class="j-dot"></div>
-            <span class="j-year">Now</span>
-            <div class="j-info">
-              <h4>MCA — JAIN University, Bangalore</h4>
-              <p>Continuing to grow, build &amp; explore</p>
+          <div
+            class="testi-card"
+            data-aos="fade-up"
+            data-aos-delay="100"
+            style="display: flex; flex-direction: column"
+          >
+            <div class="testi-quote-icon">
+              <i class="fa-solid fa-quote-left"></i>
+            </div>
+            <p style="flex: 1">
+              "Parv's attention to detail and passion for building user-friendly
+              applications stood out from day one. His GPS tracking
+              implementation and real-time updates in TrackMate were truly
+              impressive."
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">T</div>
+              <div>
+                <strong>Technical Reviewer</strong><span>Final Year Jury</span>
+              </div>
+            </div>
+          </div>
+          <div
+            class="testi-card"
+            data-aos="fade-up"
+            data-aos-delay="200"
+            style="display: flex; flex-direction: column"
+          >
+            <div class="testi-quote-icon">
+              <i class="fa-solid fa-quote-left"></i>
+            </div>
+            <p style="flex: 1">
+              "TrackMate was one of the most complete and well-implemented
+              student projects I have seen in my years of reviewing final-year
+              submissions. A truly production-ready application."
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">D</div>
+              <div>
+                <strong>Prof. Dhaval</strong><span>Atmiya University</span>
+              </div>
             </div>
           </div>
         </div>
-
-        <div class="social-links">
-          <a href="https://github.com/Parvmer26" target="_blank" rel="noopener" class="s-chip"><i class="fa-brands fa-github"></i> GitHub</a>
-          <a href="https://www.linkedin.com/in/parvmer26" target="_blank" rel="noopener" class="s-chip"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
-          <a href="https://x.com/ItsParvmer" target="_blank" rel="noopener" class="s-chip"><i class="fa-brands fa-x-twitter"></i> Twitter</a>
-          <a href="https://www.instagram.com/itsparvmer" target="_blank" rel="noopener" class="s-chip"><i class="fa-brands fa-instagram"></i> Instagram</a>
-        </div>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<!-- SKILLS -->
-<section id="skills" class="section skills-section">
-  <div class="section-container">
-    <span class="eyebrow">What I Know</span>
-    <h2 class="section-title">Skills &amp; Expertise</h2>
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+      <div class="section-container">
+        <span class="eyebrow">Let's Talk</span>
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="contact-intro">
+          Open to opportunities in web development, mobile development and
+          creative design. I would love to discuss roles, projects and
+          collaborations.
+        </p>
 
-    <div class="marquee-outer">
-      <div class="marquee-inner">
-        <div class="marquee-track">
-          <span>Flutter</span><span>Dart</span><span>Firebase</span><span>GetX</span><span>Provider</span><span>REST APIs</span><span>OpenStreetMap</span><span>GPS Integration</span><span>Nearby Connections</span><span>QR Code</span><span>Material Design</span><span>Lottie</span><span>Git &amp; GitHub</span><span>Android Studio</span><span>Firestore</span><span>Cloud Storage</span><span>HTML</span><span>CSS</span><span>JavaScript</span>
-          <span>Flutter</span><span>Dart</span><span>Firebase</span><span>GetX</span><span>Provider</span><span>REST APIs</span><span>OpenStreetMap</span><span>GPS Integration</span><span>Nearby Connections</span><span>QR Code</span><span>Material Design</span><span>Lottie</span><span>Git &amp; GitHub</span><span>Android Studio</span><span>Firestore</span><span>Cloud Storage</span><span>HTML</span><span>CSS</span><span>JavaScript</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="skill-grid">
-      <div class="skill-card" data-aos="fade-up">
-        <div class="skill-card-icon"><i class="fa-solid fa-mobile-screen"></i></div>
-        <h3>Mobile &amp; UI</h3>
-        <div class="proj-stack">
-          <span>Flutter</span>
-          <span>Dart</span>
-          <span>Material Design 3</span>
-          <span>Responsive Layouts</span>
-          <span>Custom Animations</span>
-          <span>Lottie</span>
-          <span>Deep Linking</span>
-          <span>Push Notifications (FCM)</span>
-          <span>Hero Animations</span>
-          <span>Figma → Flutter</span>
-        </div>
-      </div>
-
-      <div class="skill-card" data-aos="fade-up" data-aos-delay="100">
-        <div class="skill-card-icon"><i class="fa-solid fa-cloud"></i></div>
-        <h3>Backend &amp; Cloud</h3>
-        <div class="proj-stack">
-          <span>Firebase Auth</span>
-          <span>Firestore</span>
-          <span>Realtime Database</span>
-          <span>Cloud Storage</span>
-          <span>FCM &amp; Crashlytics</span>
-          <span>REST APIs</span>
-          <span>JSON Serialization</span>
-          <span>GetX</span>
-          <span>Provider</span>
-          <span>Clean Architecture (MVVM)</span>
-          <span>SQLite</span>
-          <span>shared_preferences</span>
-          <span>Supabase</span>
-          <span>GitHub Actions CI/CD</span>
-          <span>Play Store Publishing</span>
-          <span>App Store (Xcode)</span>
-        </div>
-      </div>
-
-      <div class="skill-card" data-aos="fade-up" data-aos-delay="200">
-        <div class="skill-card-icon"><i class="fa-solid fa-map-location-dot"></i></div>
-        <h3>Maps, Device &amp; Testing</h3>
-        <div class="proj-stack">
-          <span>GPS Integration</span>
-          <span>OpenStreetMap</span>
-          <span>Nearby Connections API</span>
-          <span>QR Code Integration</span>
-          <span>Offline-First Architecture</span>
-          <span>flutter_test</span>
-          <span>Unit &amp; Widget Testing</span>
-          <span>Integration Testing</span>
-          <span>Postman API Testing</span>
-          <span>React.js</span>
-          <span>JavaScript</span>
-          <span>HTML &amp; CSS</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- EXPERIENCE -->
-<section id="experience" class="section exp-section">
-  <div class="section-container">
-    <span class="eyebrow">My Journey</span>
-    <h2 class="section-title">Experience</h2>
-
-    <div class="exp-wrapper">
-      <div class="exp-spine"></div>
-      <div class="exp-entry" data-aos="fade-up">
-        <div class="exp-node">
-          <div class="exp-node-pulse"></div>
-          <div class="exp-node-core"></div>
-        </div>
-        <div class="exp-card">
-          <div class="exp-card-header">
-            <div class="exp-card-title">
-              <h3>Flutter Developer Intern</h3>
-              <p class="exp-company"><i class="fa-solid fa-building"></i> Divine IT Solutions &nbsp;·&nbsp; On-site, Rajkot</p>
+        <div class="contact-layout">
+          <div class="contact-info" data-aos="fade-right">
+            <div class="ci-row">
+              <div class="ci-icon-wrap">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div>
+                <span class="ci-label">Email</span>
+                <a
+                  href="https://mail.google.com/mail/?view=cm&fs=1&to=parvmer32@gmail.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >parvmer32@gmail.com</a
+                >
+              </div>
             </div>
-            <div class="exp-date-badge">Oct 2025 – Feb 2026</div>
-          </div>
-          <div class="exp-tech-row">
-            <span>Flutter</span><span>Dart</span><span>Firebase</span><span>GetX</span><span>Provider</span><span>REST API</span><span>GitHub Actions</span><span>Play Store</span><span>App Store</span>
-          </div>
-          <ul class="exp-points">
-            <li>
-              <i class="fa-solid fa-circle-check"></i>
-              <span>Owned end-to-end <strong>UI redesign</strong> of a production Flutter app — translated Figma mockups into pixel-perfect Material Design 3 interfaces, reducing reported UI bugs by <strong>40%</strong> post-launch across 3+ screens.</span>
-            </li>
-            <li>
-              <i class="fa-solid fa-circle-check"></i>
-              <span>Engineered <strong>FCM push notifications, deep linking, and background task scheduling</strong> across 3 client apps, directly improving user retention and re-engagement on Android and iOS.</span>
-            </li>
-            <li>
-              <i class="fa-solid fa-circle-check"></i>
-              <span>Architected state management using <strong>GetX and Provider</strong> following Clean Architecture (MVVM), reducing widget rebuild frequency by 30% and measurably improving app responsiveness.</span>
-            </li>
-            <li>
-              <i class="fa-solid fa-circle-check"></i>
-              <span>Integrated <strong>10+ third-party REST APIs</strong> with JSON serialization alongside Firebase Auth, Firestore, Realtime Database, and Cloud Storage; built offline-first data sync using SQLite and shared_preferences.</span>
-            </li>
-            <li>
-              <i class="fa-solid fa-circle-check"></i>
-              <span>Automated the full build, test, and release pipeline using <strong>GitHub Actions CI/CD</strong>, cutting manual deployment effort per release cycle by 60%.</span>
-            </li>
-            <li>
-              <i class="fa-solid fa-circle-check"></i>
-              <span>Built unit, widget, and integration test suites using <strong>flutter_test</strong>, achieving full coverage across all critical user flows before every Play Store and App Store submission.</span>
-            </li>
-            <li>
-              <i class="fa-solid fa-circle-check"></i>
-              <span>Shipped features across <strong>6–7 production Flutter apps</strong> serving 100–1,000+ active users across fintech, logistics, and services verticals — handling independent release signing, versioning, and store deployments.</span>
-            </li>
-          </ul>
-          <div class="exp-impact">
-            <span class="impact-label"><i class="fa-solid fa-chart-line"></i> Impact Score</span>
-            <div class="impact-track"><div class="impact-fill" data-w="92"></div></div>
-            <span class="impact-score">92/100</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- PROJECTS -->
-<section id="projects" class="section proj-section">
-  <div class="section-container">
-    <span class="eyebrow">My Work</span>
-    <h2 class="section-title">Featured Projects</h2>
-
-    <div class="proj-grid">
-      <!-- TrackMate — Featured -->
-      <div class="proj-card proj-featured" data-aos="fade-up">
-        <div class="proj-spotlight"></div>
-        <div class="proj-body">
-          <div class="proj-head">
-            <span class="proj-index">01</span>
-            <span class="proj-live-badge"><i class="fa-solid fa-graduation-cap"></i> Final Year Project</span>
-          </div>
-          <div class="proj-icon-wrap"><i class="fa-solid fa-bus"></i></div>
-          <h3>TrackMate</h3>
-          <p class="proj-subtitle">Real-Time Bus Tracking System</p>
-          <p class="proj-desc">A Flutter &amp; Firebase-powered school bus tracking system built for student safety. Delivers live GPS tracking via OpenStreetMap with <strong>sub-2-second sync latency</strong>, QR-based student check-ins, and automated SMS alerts to parents. Role-based access for administrators, conductors, and students — eliminating manual tracking and reducing operational overhead by 90%. Architected with a modular, scalable clean structure with extension points for live ETA and route optimization.</p>
-          <div class="proj-stack">
-            <span>Flutter</span><span>Firebase Realtime DB</span><span>OpenStreetMap</span><span>GPS</span><span>QR Scanner</span><span>SMS Alerts</span><span>Clean Architecture</span>
-          </div>
-          <div class="proj-footer">
-            <a href="https://github.com/Parvmer26/Trackmate_BusTracking_System" target="_blank" rel="noopener" class="proj-btn">
-              <i class="fa-brands fa-github"></i> View on GitHub
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Linqdrop -->
-      <div class="proj-card" data-aos="fade-up" data-aos-delay="100">
-        <div class="proj-spotlight"></div>
-        <div class="proj-body">
-          <div class="proj-head"><span class="proj-index">02</span></div>
-          <div class="proj-icon-wrap"><i class="fa-solid fa-wifi"></i></div>
-          <h3>Linqdrop</h3>
-          <p class="proj-subtitle">Offline Peer-to-Peer Sharing App</p>
-          <p class="proj-desc">An offline-first Flutter app for encrypted file, link, and text transfers between Android devices — no internet required. Uses Google's Nearby Connections API with QR code-based device pairing achieving a <strong>3-second average connection time</strong> and robust error-recovery for stable sessions over Bluetooth and Wi-Fi. Features a modern Material 3 UI with theme switching and native sharing integration.</p>
-          <div class="proj-stack">
-            <span>Flutter</span><span>Nearby Connections API</span><span>QR Pairing</span><span>Material 3</span><span>Bluetooth / Wi-Fi</span><span>Offline-First</span>
-          </div>
-          <div class="proj-footer">
-            <a href="https://github.com/Parvmer26/Linqdrop" target="_blank" rel="noopener" class="proj-btn">
-              <i class="fa-brands fa-github"></i> View on GitHub
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- ClimateIQ -->
-      <div class="proj-card" data-aos="fade-up" data-aos-delay="150">
-        <div class="proj-spotlight"></div>
-        <div class="proj-body">
-          <div class="proj-head"><span class="proj-index">03</span></div>
-          <div class="proj-icon-wrap"><i class="fa-solid fa-cloud-sun"></i></div>
-          <h3>ClimateIQ</h3>
-          <p class="proj-subtitle">Location-Based Weather App</p>
-          <p class="proj-desc">A cross-platform weather app with GPS-based real-time forecasts and a <strong>sub-1.5-second first-launch load time</strong> through API response caching. Integrates OpenWeatherMap REST API using clean architecture with optimized state management. Presents temperature, humidity, wind speed, and conditions through a polished UI with custom Lottie animations, including comprehensive error handling for location permissions and network failures.</p>
-          <div class="proj-stack">
-            <span>Flutter</span><span>OpenWeatherMap API</span><span>Lottie</span><span>GPS</span><span>Dart</span><span>Response Caching</span>
-          </div>
-          <div class="proj-footer">
-            <a href="https://github.com/Parvmer26/ClimateIQ" target="_blank" rel="noopener" class="proj-btn">
-              <i class="fa-brands fa-github"></i> View on GitHub
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Cartify -->
-      <div class="proj-card" data-aos="fade-up" data-aos-delay="200">
-        <div class="proj-spotlight"></div>
-        <div class="proj-body">
-          <div class="proj-head"><span class="proj-index">04</span></div>
-          <div class="proj-icon-wrap"><i class="fa-solid fa-cart-shopping"></i></div>
-          <h3>Cartify</h3>
-          <p class="proj-subtitle">E-Commerce UI Application</p>
-          <p class="proj-desc">A production-quality Flutter e-commerce UI with a reusable component architecture covering product listing, cart, and checkout — built to responsive layout principles for multi-device support. Implements <strong>Hero animations</strong> for seamless screen transitions and Provider for reactive cart state with real-time badge count updates. Serves as a scalable foundation for full-featured retail applications.</p>
-          <div class="proj-stack">
-            <span>Flutter</span><span>Dart</span><span>Provider</span><span>Hero Animations</span><span>Responsive Design</span>
-          </div>
-          <div class="proj-footer">
-            <a href="https://github.com/Parvmer26/EcommerceApp" target="_blank" rel="noopener" class="proj-btn">
-              <i class="fa-brands fa-github"></i> View on GitHub
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- TESTIMONIALS -->
-<section class="section testi-section">
-  <div class="section-container">
-    <span class="eyebrow">Kind Words</span>
-    <h2 class="section-title">Testimonials</h2>
-    <div class="testi-grid">
-      <div class="testi-card" data-aos="fade-up" style="display:flex;flex-direction:column;">
-        <div class="testi-quote-icon"><i class="fa-solid fa-quote-left"></i></div>
-        <p style="flex:1;">"During his internship, Parv showcased excellent UI design skills and strong independence. He quickly understood project goals and delivered clean, functional code for our development modules."</p>
-        <div class="testi-author">
-          <div class="testi-avatar">M</div>
-          <div><strong>Mentor</strong><span>Zentech Solution</span></div>
-        </div>
-      </div>
-      <div class="testi-card" data-aos="fade-up" data-aos-delay="100" style="display:flex;flex-direction:column;">
-        <div class="testi-quote-icon"><i class="fa-solid fa-quote-left"></i></div>
-        <p style="flex:1;">"Parv's attention to detail and passion for building user-friendly applications stood out from day one. His GPS tracking implementation and real-time updates in TrackMate were truly impressive."</p>
-        <div class="testi-author">
-          <div class="testi-avatar">T</div>
-          <div><strong>Technical Reviewer</strong><span>Final Year Jury</span></div>
-        </div>
-      </div>
-      <div class="testi-card" data-aos="fade-up" data-aos-delay="200" style="display:flex;flex-direction:column;">
-        <div class="testi-quote-icon"><i class="fa-solid fa-quote-left"></i></div>
-        <p style="flex:1;">"TrackMate was one of the most complete and well-implemented student projects I have seen in my years of reviewing final-year submissions. A truly production-ready application."</p>
-        <div class="testi-author">
-          <div class="testi-avatar">D</div>
-          <div><strong>Prof. Dhaval</strong><span>Atmiya University</span></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact" class="section contact-section">
-  <div class="section-container">
-    <span class="eyebrow">Let's Talk</span>
-    <h2 class="section-title">Get In Touch</h2>
-    <p class="contact-intro">Have a project in mind or want to discuss opportunities? I'd love to hear from you and explore how we can build something great together.</p>
-
-    <div class="contact-layout">
-      <div class="contact-info" data-aos="fade-right">
-        <div class="ci-row">
-          <div class="ci-icon-wrap"><i class="fa-solid fa-envelope"></i></div>
-          <div>
-            <span class="ci-label">Email</span>
-            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=parvmer32@gmail.com" target="_blank" rel="noopener noreferrer">parvmer32@gmail.com</a>
-          </div>
-        </div>
-        <div class="ci-row">
-          <div class="ci-icon-wrap"><i class="fa-solid fa-location-dot"></i></div>
-          <div>
-            <span class="ci-label">Location</span>
-            <span>Rajkot, Gujarat, India</span>
-          </div>
-        </div>
-        <div class="ci-row">
-          <div class="ci-icon-wrap"><i class="fa-solid fa-phone"></i></div>
-          <div>
-            <span class="ci-label">Phone</span>
-            <a href="tel:+919429576276">+91 94295 76276</a>
-          </div>
-        </div>
-        <div class="ci-row">
-          <div class="ci-icon-wrap"><i class="fa-brands fa-github"></i></div>
-          <div>
-            <span class="ci-label">GitHub</span>
-            <a href="https://github.com/Parvmer26" target="_blank" rel="noopener">github.com/Parvmer26</a>
-          </div>
-        </div>
-        <div class="contact-socials">
-          <a href="https://github.com/Parvmer26" target="_blank" rel="noopener" class="soc-btn" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-          <a href="https://www.linkedin.com/in/parvmer26" target="_blank" rel="noopener" class="soc-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-          <a href="https://x.com/ItsParvmer" target="_blank" rel="noopener" class="soc-btn" aria-label="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a>
-          <a href="https://www.instagram.com/itsparvmer" target="_blank" rel="noopener" class="soc-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-        </div>
-      </div>
-
-      <div class="contact-form-box" data-aos="fade-left">
-        <form id="contact-form" novalidate>
-          <div class="form-row-2">
-            <div class="fg">
-              <label for="f-name">Name</label>
-              <input id="f-name" type="text" name="from_name" placeholder="Your full name" required />
+            <div class="ci-row">
+              <div class="ci-icon-wrap">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <span class="ci-label">Location</span>
+                <span>Rajkot, Gujarat, India</span>
+              </div>
             </div>
-            <div class="fg">
-              <label for="f-email">Email</label>
-              <input id="f-email" type="email" name="from_email" placeholder="your@email.com" required />
+            <div class="ci-row">
+              <div class="ci-icon-wrap"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <span class="ci-label">Phone</span>
+                <a href="tel:+919429576276">+91 94295 76276</a>
+              </div>
+            </div>
+            <div class="ci-row">
+              <div class="ci-icon-wrap">
+                <i class="fa-brands fa-github"></i>
+              </div>
+              <div>
+                <span class="ci-label">GitHub</span>
+                <a
+                  href="https://github.com/Parvmer26"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/Parvmer26</a
+                >
+              </div>
+            </div>
+            <div class="contact-socials">
+              <a
+                href="https://github.com/Parvmer26"
+                target="_blank"
+                rel="noopener"
+                class="soc-btn"
+                aria-label="GitHub"
+                ><i class="fa-brands fa-github"></i
+              ></a>
+              <a
+                href="https://www.linkedin.com/in/parvmer26"
+                target="_blank"
+                rel="noopener"
+                class="soc-btn"
+                aria-label="LinkedIn"
+                ><i class="fa-brands fa-linkedin-in"></i
+              ></a>
+              <a
+                href="https://x.com/ItsParvmer"
+                target="_blank"
+                rel="noopener"
+                class="soc-btn"
+                aria-label="X / Twitter"
+                ><i class="fa-brands fa-x-twitter"></i
+              ></a>
+              <a
+                href="https://www.instagram.com/itsparvmer"
+                target="_blank"
+                rel="noopener"
+                class="soc-btn"
+                aria-label="Instagram"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
             </div>
           </div>
-          <div class="fg">
-            <label for="f-subject">Subject</label>
-            <input id="f-subject" type="text" name="subject" placeholder="What's this about?" />
+
+          <div class="contact-form-box" data-aos="fade-left">
+            <form id="contact-form" novalidate>
+              <div class="form-row-2">
+                <div class="fg">
+                  <label for="f-name">Name</label>
+                  <input
+                    id="f-name"
+                    type="text"
+                    name="from_name"
+                    placeholder="Your full name"
+                    required
+                  />
+                </div>
+                <div class="fg">
+                  <label for="f-email">Email</label>
+                  <input
+                    id="f-email"
+                    type="email"
+                    name="from_email"
+                    placeholder="your@email.com"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="fg">
+                <label for="f-subject">Subject</label>
+                <input
+                  id="f-subject"
+                  type="text"
+                  name="subject"
+                  placeholder="What's this about?"
+                />
+              </div>
+              <div class="fg">
+                <label for="f-msg">Message</label>
+                <textarea
+                  id="f-msg"
+                  rows="5"
+                  name="message"
+                  placeholder="Tell me about your project or opportunity..."
+                ></textarea>
+              </div>
+              <button type="submit" class="btn-solid btn-full" id="submit-btn">
+                <i class="fa-solid fa-paper-plane"></i> Drop a Mail
+              </button>
+            </form>
           </div>
-          <div class="fg">
-            <label for="f-msg">Message</label>
-            <textarea id="f-msg" rows="5" name="message" placeholder="Tell me about your project or opportunity..."></textarea>
-          </div>
-          <button type="submit" class="btn-solid btn-full" id="submit-btn">
-            <i class="fa-solid fa-paper-plane"></i> Drop a Mail
-          </button>
-        </form>
+        </div>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<!-- FOOTER -->
-<footer class="site-footer">
-  <div class="footer-container">
-    <div class="f-logo">PM<span class="ac">.</span></div>
-    <p>Designed &amp; developed by <strong>Parv Mer</strong> &nbsp;·&nbsp; Flutter Developer &nbsp;·&nbsp; Rajkot, India</p>
-    <a href="#home" class="back-top"><i class="fa-solid fa-arrow-up"></i> Top</a>
-  </div>
-</footer>
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="f-logo">PM<span class="ac">.</span></div>
+        <p>
+          Designed &amp; developed by <strong>Parv Mer</strong> &nbsp;·&nbsp;
+          Web &amp; Mobile Developer &nbsp;·&nbsp; Rajkot, India
+        </p>
+        <a href="#home" class="back-top"
+          ><i class="fa-solid fa-arrow-up"></i> Top</a
+        >
+      </div>
+    </footer>
 
-<!-- EmailJS deferred -->
-<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js" defer></script>
-<script src="script.js" defer></script>
-</body>
+    <!-- EmailJS deferred -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"
+      defer
+    ></script>
+    <script src="script.js" defer></script>
+  </body>
 </html>

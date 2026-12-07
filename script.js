@@ -789,19 +789,23 @@ function initProjectCardGlow() {
   });
 }
 
+
+
 /* ═══════════════════════════════════════════════════════════════
    7. TYPED TEXT
 ═══════════════════════════════════════════════════════════════ */
 const typedEl = document.getElementById('typed-word');
+
 const PHRASES = [
-  'Scalable Flutter Apps.',
-  'Mobile Application Systems.',
-  'Cloud-Backend Firebase.',
-  'Real-Time Location Systems.',
-  'Cross-Platform Systems.',
-  'High-Performance Interfaces.',
-  'Production-Ready Deployments.',
+  'Modern Websites.',
+  'Flutter Applications.',
+  'ERP & CRM Solutions.',
+  'Creative Visuals.',
+  'Web Applications.',
+  'E-Commerce Experiences.',
+  'Responsive Interfaces.',
 ];
+
 let pi = 0, ci = 0, del = false;
 
 function runTyped() {
@@ -809,10 +813,19 @@ function runTyped() {
   const p = PHRASES[pi];
   typedEl.textContent = del ? p.slice(0, ci - 1) : p.slice(0, ci + 1);
   del ? ci-- : ci++;
-  if (!del && ci === p.length) { del = true; setTimeout(runTyped, 1900); return; }
-  if ( del && ci === 0)        { del = false; pi = (pi + 1) % PHRASES.length; }
+  if (!del && ci === p.length) {
+    del = true;
+    setTimeout(runTyped, 1900);
+    return;
+  }
+  if (del && ci === 0) {
+    del = false;
+    pi = (pi + 1) % PHRASES.length;
+  }
   setTimeout(runTyped, del ? 52 : 88);
 }
+
+
 
 /* ═══════════════════════════════════════════════════════════════
    8. CUSTOM CURSOR — Desktop only
