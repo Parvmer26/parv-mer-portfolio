@@ -24,17 +24,45 @@ const lerp = (a, b, t) => a + (b - a) * t;
 const clamp = (v, mn, mx) => Math.min(Math.max(v, mn), mx);
 
 const IS_MOBILE = () => window.innerWidth < 768;
-const IS_TOUCH  = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
 
-/* Device tier — determines particle counts and feature flags */
+const IS_TOUCH =
+  'ontouchstart' in window ||
+  navigator.maxTouchPoints > 0;
+
+const REDUCED_MOTION = window.matchMedia(
+  '(prefers-reduced-motion: reduce)'
+).matches;
+
 const TIER = (() => {
-  const w = window.innerWidth;
-  const cores = navigator.hardwareConcurrency || 2;
-  const ram   = navigator.deviceMemory || 4;
-  if (w < 480 || cores <= 2 || ram <= 2) return 'low';
-  if (w < 768 || cores <= 4 || ram <= 4) return 'mid';
+  const cores = navigator.hardwareConcurrency || 4;
+  const ram = navigator.deviceMemory || 4;
+
+  const mobileDevice =
+    IS_MOBILE() ||
+    window.matchMedia('(pointer: coarse)').matches ||
+    /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
+
+  if (
+    mobileDevice ||
+    REDUCED_MOTION ||
+    navigator.connection?.saveData === true ||
+    cores <= 2 ||
+    ram <= 2
+  ) {
+    return 'low';
+  }
+
+  if (cores <= 4 || ram <= 4) return 'mid';
+
   return 'high';
 })();
+
+const LITE_MODE = TIER !== 'high';
+
+document.documentElement.classList.toggle(
+  'lite-mode',
+  LITE_MODE
+);
 
 /* Page visibility — all animation loops check this */
 let PAGE_VISIBLE = true;
@@ -48,8 +76,7 @@ document.addEventListener('visibilitychange', () => {
    PERF: Only runs on desktop (mid/high tier)
 ═══════════════════════════════════════════════════════════════ */
 (function initBgParticles() {
-  /* Skip entirely on mobile — aurora blobs handle the visual */
-  if (TIER === 'low') return;
+  if (LITE_MODE) return;
 
   const canvas = document.getElementById('bg-canvas');
   if (!canvas) return;
@@ -147,6 +174,8 @@ document.addEventListener('visibilitychange', () => {
    rings, star-dust — all faked beautifully with 2D canvas.
 ═══════════════════════════════════════════════════════════════ */
 (function initHero3D() {
+  if (LITE_MODE) return;
+
   const canvas = document.getElementById('hero-3d');
   if (!canvas) return;
 
@@ -414,7 +443,7 @@ document.addEventListener('visibilitychange', () => {
   const lc = document.getElementById('loader-canvas');
   let stopLoaderCanvas = false;
 
-  if (lc) {
+ if (lc && !LITE_MODE) {
     lc.width  = window.innerWidth;
     lc.height = window.innerHeight;
     const lctx = lc.getContext('2d');
@@ -471,29 +500,48 @@ document.addEventListener('visibilitychange', () => {
     window._stopLoaderCanvas = () => { stopLoaderCanvas = true; };
   }
 
-  /* Tagline character animation */
-  const raw = tagEl ? tagEl.textContent : '';
-  if (tagEl) {
-    tagEl.innerHTML = '';
-    [...raw].forEach((ch, i) => {
-      const s = document.createElement('span');
-      s.textContent = ch === ' ' ? '\u00a0' : ch;
-      Object.assign(s.style, {
+  
+/* Tagline character animation */
+if (tagEl) {
+  let charIndex = 0;
+
+  const groups = tagEl.querySelectorAll('.loader-word');
+
+  groups.forEach(group => {
+    const text = group.textContent.trim();
+
+    group.textContent = '';
+
+    [...text].forEach(ch => {
+      const span = document.createElement('span');
+
+      span.className = 'loader-char';
+      span.textContent = ch === ' ' ? '\u00a0' : ch;
+
+      Object.assign(span.style, {
         display: 'inline-block',
         opacity: '0',
         transform: 'translateY(28px)',
-        transition: `opacity .32s ease ${i*.026}s, transform .32s ease ${i*.026}s`,
+        transition: `
+          opacity .32s ease ${charIndex * .026}s,
+          transform .32s ease ${charIndex * .026}s
+        `
       });
-      tagEl.appendChild(s);
+
+      group.appendChild(span);
+      charIndex++;
     });
-    /* Trigger animation on next paint */
-    requestAnimationFrame(() => requestAnimationFrame(() => {
-      tagEl.querySelectorAll('span').forEach(s => {
-        s.style.opacity = '1';
-        s.style.transform = 'translateY(0)';
+  });
+
+  requestAnimationFrame(() => {
+    requestAnimationFrame(() => {
+      tagEl.querySelectorAll('.loader-char').forEach(span => {
+        span.style.opacity = '1';
+        span.style.transform = 'translateY(0)';
       });
-    }));
-  }
+    });
+  });
+}
 
   const msgs = [
     'Loading assets...',
@@ -552,7 +600,7 @@ function startPageAnimations() {
      Use CSS IntersectionObserver fade-in instead.
      Zero JS per frame, zero ScrollTrigger overhead.
   ── */
-  if (IS_MOBILE()) {
+  if (LITE_MODE) {
     /* Hero still animates — it's a one-shot, not scroll-driven */
     const htl = gsap.timeline({ defaults: { ease: 'power3.out' } });
     htl
@@ -831,7 +879,11 @@ function runTyped() {
    8. CUSTOM CURSOR — Desktop only
 ═══════════════════════════════════════════════════════════════ */
 (function initCursor() {
-  if (IS_TOUCH || window.matchMedia('(hover:none)').matches) return;
+  if (
+    LITE_MODE ||
+    IS_TOUCH ||
+    window.matchMedia('(hover:none)').matches
+  ) return;
 
   const dot  = $('#cursor-dot');
   const ring = $('#cursor-ring');
@@ -873,8 +925,8 @@ const navAs       = $$('#desktop-nav a');
 window.addEventListener('scroll', () => {
   scrollY = window.scrollY;
 
-  /* Parallax tick */
-  if (!scrollTick) {
+ /* Parallax tick */
+if (!LITE_MODE && !scrollTick) {
     scrollTick = true;
     requestAnimationFrame(() => {
       const orb  = $('.hero-glow-orb');

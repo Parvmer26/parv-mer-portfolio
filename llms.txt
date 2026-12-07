@@ -1,17 +1,123 @@
-Parv Mer
 
-Flutter Developer from Rajkot.
+# Parv Mer
 
-Creator of:
-TrackMate
-Linqdrop
-Playbit
+> Full Stack Web and Mobile Developer and Creative Designer based in Rajkot, Gujarat, India.
 
-Skills:
-Flutter
-Firebase
-Node.js
-Full Stack Development
+Parv Mer is a developer and creative designer with over two years of experience in responsive web development, cross-platform mobile applications, business software and digital design.
 
-Website:
-https://parv-portfolio.symplyn.in
+He has contributed to four live websites and six to seven production mobile applications.
+
+## Official Website
+
+- Portfolio: https://parv-portfolio.symplyn.in/
+
+## Professional Expertise
+
+- Full Stack Web Development
+- Mobile Application Development
+- React.js Development
+- Flutter and Dart Development
+- ERP and CRM Software
+- E-Commerce Development
+- Web Applications and Admin Panels
+- Firebase and Supabase Integration
+- REST API Integration
+- Responsive Web Design
+- UI/UX Design
+- Graphic Design
+- Social Media Design
+- AI-Generated Visuals
+- Presentation Design
+- Video Editing
+- Website Deployment and Maintenance
+- Search Engine Optimization
+
+## Professional Experience
+
+### SuperMedia
+
+Role: Creative Designer and Web Developer
+Duration: June 2026 to Present
+
+Responsibilities include social media design, branding, promotional graphics, creative visual concepts, AI-generated visuals, presentations, video editing, responsive web development and website maintenance.
+
+### Divine IT Solutions
+
+Role: Flutter Developer Intern
+Duration: October 2025 to February 2026
+
+Experience includes Flutter application development, Firebase integration, REST APIs, state management, UI implementation, testing, CI/CD and Android and iOS application deployment.
+
+## Featured Projects
+
+### TrackMate
+
+Real-time school bus tracking system developed using Flutter, Firebase, GPS and OpenStreetMap. Features live tracking, QR-based student check-ins and automated SMS alerts.
+
+GitHub: https://github.com/Parvmer26/Trackmate_BusTracking_System
+
+### Linqdrop
+
+Offline peer-to-peer file, link and text sharing application developed using Flutter and Nearby Connections API.
+
+GitHub: https://github.com/Parvmer26/Linqdrop
+
+### ClimateIQ
+
+Location-based weather application using Flutter, GPS and OpenWeatherMap REST API.
+
+GitHub: https://github.com/Parvmer26/ClimateIQ
+
+### Cartify
+
+Flutter e-commerce UI application featuring responsive product listings, cart management and reusable UI components.
+
+GitHub: https://github.com/Parvmer26/EcommerceApp
+
+### SuperMedia
+
+Responsive creative agency website developed using React.js, showcasing design, content creation and web development services.
+
+Website: https://supermedia.co.in/
+
+### O3 Greentech
+
+Corporate website developed for an industrial ozone technology solutions provider using React.js.
+
+Website: https://o3greentech.com/
+
+### Ice Cream Mixes
+
+Responsive e-commerce catalog featuring 16 products, category-based filtering, product search, shopping cart and WhatsApp ordering.
+
+Website: https://icecreammix.symplyn.in/
+
+## Technical Skills
+
+React.js, JavaScript, HTML5, CSS3, Flutter, Dart, Firebase, Supabase, SQLite, REST APIs, GetX, Provider, Git, GitHub, GitHub Actions, Figma, Canva and responsive design.
+
+## Education
+
+- Master of Computer Applications (MCA), JAIN (Deemed-to-be University), currently pursuing.
+- Bachelor of Computer Applications (BCA), Atmiya University, Rajkot.
+
+## Location
+
+Rajkot, Gujarat, India.
+
+## Professional Availability
+
+Open to opportunities in web development, mobile application development, creative design and business software development.
+
+## Official Profiles
+
+- GitHub: https://github.com/Parvmer26
+- LinkedIn: https://www.linkedin.com/in/parvmer26
+- X: https://x.com/ItsParvmer
+- Instagram: https://www.instagram.com/itsparvmer
+
+## Contact
+
+Email: parvmer32@gmail.com
+
+Portfolio: https://parv-portfolio.symplyn.in/

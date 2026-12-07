@@ -1,8 +1,27 @@
+
 {
-"name":"Parv Mer Portfolio",
-"short_name":"Parv",
-"start_url":"/",
-"display":"standalone",
-"theme_color":"#000000",
-"background_color":"#000000"
+  "id": "/",
+  "name": "Parv Mer | Developer & Creative Designer",
+  "short_name": "Parv Mer",
+  "description": "Professional portfolio of Parv Mer, Full Stack Web and Mobile Developer and Creative Designer from Rajkot, India.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#060a10",
+  "theme_color": "#060a10",
+  "lang": "en-IN",
+  "dir": "ltr",
+  "categories": [
+    "portfolio",
+    "business",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/assets/icons/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
 }
